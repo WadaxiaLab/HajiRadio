@@ -1,6 +1,6 @@
 # HajiRadio
 
-![HajiRadio](docs/cover.webp)
+![HajiRadio](cover.webp)
 
 > 把音乐还给桌面，把杂音留给过去。
 
